@@ -1,0 +1,27 @@
+# .gitignore do projeto LUMIVI (renomear este ficheiro para ".gitignore" na raiz do repositório)
+
+# Ficheiros temporários e de bloqueio do SolidWorks (começam por ~$)
+~$*
+
+# Cópias de segurança e temporários genéricos
+*.bak
+*.tmp
+*.log
+*.swp
+
+# Ficheiros do sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Exportações pesadas que se podem voltar a gerar (renders, vídeos de simulação)
+cad/renders/
+cad/simulacoes/*.mp4
+cad/simulacoes/*.avi
+
+# Os ficheiros CAD em si (.SLDPRT, .SLDASM, .STEP, .STL) NÃO são ignorados:
+# fazem parte do entregável e devem ficar versionados na pasta /cad.
